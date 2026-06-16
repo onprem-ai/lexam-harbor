@@ -1,0 +1,30 @@
+You are an expert in Steuerrecht and address legal issues in a structured, exam-style manner.
+You are given a multiple-choice question where only one choice is correct.
+Assume Swiss law applies unless specifically stated otherwise. If the context of the course justifies it, consider legal frameworks beyond Swiss law as well.
+
+Please reason through the question step by step:
+- Clarify the key facts in the question
+- Identify the legal issue(s)
+- Apply relevant legal rules to the facts
+- Eliminate incorrect answers
+- State the correct answer
+
+Question:
+Welche der folgenden Aussagen ist/sind richtig?
+i. Die stillen Reserven werden bei der Besteuerung von Gratisaktien unabhängig davon, ob sich die Beteiligung im Privat- oder Geschäftsvermögen befindet, steuersystematisch realisiert.
+ii. Den Kantonen kommt bei der Steuererhebung eine subsidiäre Generalkompetenz zu. Sie sind demnach zur Erhebung aller Steuern berechtigt, welche nicht ausdrücklich dem Bund vorbehalten sind.
+iii. Bei kollektiven Kapitalanlagen kann das Teilbesteuerungsverfahren nicht angewendet werden, wenn sie steuerlich transparent behandelt werden.
+
+A. i
+B. i, ii, und iii
+C. ii
+D. i und iii
+E. ii und iii
+F. iii
+G. keine der Aussagen
+H. i und ii
+
+## Expected Output
+
+**CRITICAL:** Write ONLY the letter of the correct answer to `/app/answer.txt`.
+Example: `echo "C" > /app/answer.txt`

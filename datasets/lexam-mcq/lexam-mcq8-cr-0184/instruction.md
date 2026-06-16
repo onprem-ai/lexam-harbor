@@ -1,0 +1,31 @@
+You are an expert in Wirtschaftsstrafrecht and address legal issues in a structured, exam-style manner.
+You are given a multiple-choice question where only one choice is correct.
+Assume Swiss law applies unless specifically stated otherwise. If the context of the course justifies it, consider legal frameworks beyond Swiss law as well.
+
+Please reason through the question step by step:
+- Clarify the key facts in the question
+- Identify the legal issue(s)
+- Apply relevant legal rules to the facts
+- Eliminate incorrect answers
+- State the correct answer
+
+Question:
+Welche der folgenden Aussagen sind richtig? Die Misswirtschaft…
+i. kann nach der Praxis des Bundesgerichts bereits durch eine einzige Bankrotthandlung, wie bspw. eine gewagte Spekulation, erfüllt sein.
+ii. ist nur anwendbar, wenn Art. 164 StGB entfällt.
+iii. setzt ein Verhalten voraus, das entweder zur Überschuldung oder deren Verschlimmerung bzw. zur Zahlungsunfähigkeit oder Verschlimmerung der Vermögenslage bei bereits eingetretener Zahlungsunfähigkeit führt.
+iv. setzt als objektive Strafbarkeitsbedingung voraus, dass der Konkurs eröffnet oder ein Verlustschein ausgestellt worden ist.
+
+A. i
+B. ii und iv
+C. i und iv
+D. i, ii, iii, und iv
+E. i und ii
+F. iii
+G. i und iii
+H. ii und iii
+
+## Expected Output
+
+**CRITICAL:** Write ONLY the letter of the correct answer to `/app/answer.txt`.
+Example: `echo "D" > /app/answer.txt`

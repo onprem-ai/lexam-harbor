@@ -1,0 +1,31 @@
+You are an expert in Jugendstrafrecht und Sanktionenrecht and address legal issues in a structured, exam-style manner.
+You are given a multiple-choice question where only one choice is correct.
+Assume Swiss law applies unless specifically stated otherwise. If the context of the course justifies it, consider legal frameworks beyond Swiss law as well.
+
+Please reason through the question step by step:
+- Clarify the key facts in the question
+- Identify the legal issue(s)
+- Apply relevant legal rules to the facts
+- Eliminate incorrect answers
+- State the correct answer
+
+Question:
+Welche der folgende Aussagen in Bezug auf die elektronische Überwachung (Electronic Monitoring), wäre die für den 1. Januar 2018 geplante Revision des Sanktionenrechts bereits in Kraft getreten, treffen zu?
+i. Die elektronische Überwachung hat keinen Strafcharakter, da der Vollzug ausserhalb der Strafanstalt erfolgt.
+ii. Die Vollzugsbehörde kann den Vollzug in der Form des Electronic Monitoring abbrechen oder die dem Verurteilten zustehende freie Zeit unter anderem dann einschränken, wenn er seine im Vollzugsplan festgehaltenen Pflichten verletzt.
+iii. Die elektronische Überwachung wird zur Vollzugsform.
+iv. Die Anordnung der elektronischen Überwachung setzt die Zustimmung der mit dem Verurteilten Zusammenlebenden voraus.
+
+A. i, ii, und iv
+B. ii
+C. ii, iii, und iv
+D. iii und iv
+E. keine der Aussagen
+F. ii und iii
+G. i
+H. i und iv
+
+## Expected Output
+
+**CRITICAL:** Write ONLY the letter of the correct answer to `/app/answer.txt`.
+Example: `echo "C" > /app/answer.txt`
